@@ -1,6 +1,6 @@
 # Edge-detection-opencv
 
-Aim
+``` python Aim
 To perform edge detection using Sobel, Roberts, Prewitt, Laplacian, and Canny edge detectors.
 
 Software Required
@@ -57,4 +57,4 @@ Multi-stage edge detection
 Produces clean and thin edges
 
 Result
-Thus, edges are successfully detected using Sobel, Prewitt, Roberts, Laplacian, and Canny edge detection techniques. Each method highlights edges differently based on gradient and intensity variations, improving feature extraction and analysis.
+Thus, edges are successfully detected using Sobel, Prewitt, Roberts, Laplacian, and Canny edge detection techniques. Each method highlights edges differently based on gradient and intensity variations, improving feature extraction and analysis  ``` .
